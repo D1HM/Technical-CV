@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "doc-01",
+      "fileType": "pdf",
+      "category": "other",
+      "date": "2022-11-07",
+      "title": {
+        "ar": "دليل تثبيت وإعداد نظام Wazuh وأداة Sysmon",
+        "en": "Emotional Intelligence Course – Future Path Program"
+      },
+      "issuer": {
+        "ar": "مسك المهارات (مؤسسة محمد بن سلمان)",
+        "en": "Misk Skills (Mohammed Bin Salman Foundation)"
+      },
+      "description": {
+        "ar": "شهادة إتمام دورة تدريبية لمدة ساعتين ضمن برنامج طريق المستقبل، تناولت تنمية مهارات الذكاء العاطفي ودورها في بيئة العمل وتوظيفها في حل المشكلات واتخاذ القرارات في المنظمات.",
+        "en": "Certificate of completion for a 2-hour course under the Future Path Program, covering developing emotional intelligence skills, their role in the workplace, and applying them to organizational problem-solving and decision-making."
+      }
+    },
+    {
+      "id": "doc-02",
+      "fileType": "pdf",
+      "category": "professional",
+      "date": "2022-06-22",
+      "title": {
+        "ar": "CCNA R&S: ربط الشبكات",
+        "en": "CCNA R&S: Connecting Networks"
+      },
+      "issuer": {
+        "ar": "أكاديمية سيسكو للشبكات",
+        "en": "Cisco Networking Academy"
+      },
+      "description": {
+        "ar": "شهادة إتمام دورة التوجيه والتبديل CCNA R&S: ربط الشبكات ضمن برنامج أكاديمية سيسكو للشبكات (رقم التحقق: 239d3d24-ad8d-456e-9c9e-016ec85d3d20).",
+        "en": "Certificate of completion for the CCNA Routing and Switching: Connecting Networks course through the Cisco Networking Academy program (Cert ID: 239d3d24-ad8d-456e-9c9e-016ec85d3d20)."
+      }
+    },
+    {
+      "id": "doc-03",
+      "fileType": "pdf",
+      "category": "professional",
+      "date": "2020-04-28",
+      "title": {
+        "ar": "CCNA R&S: مقدمة في الشبكات",
+        "en": "CCNA R&S: Introduction to Networks"
+      },
+      "issuer": {
+        "ar": "أكاديمية سيسكو للشبكات",
+        "en": "Cisco Networking Academy"
+      },
+      "description": {
+        "ar": "شهادة إتمام دورة التوجيه والتبديل CCNA R&S: مقدمة في الشبكات ضمن برنامج أكاديمية سيسكو للشبكات (رقم التحقق: 06e24ec3-2b3e-4e21-b1a9-f7e01477fb1d).",
+        "en": "Certificate of completion for the CCNA Routing and Switching: Introduction to Networks course through the Cisco Networking Academy program (Cert ID: 06e24ec3-2b3e-4e21-b1a9-f7e01477fb1d)."
+      }
+    },
+    {
+      "id": "doc-04",
+      "fileType": "pdf",
+      "category": "other",
+      "date": "2026",
+      "title": {
+        "ar": "شهادة المدد والأجور (التأمينات الاجتماعية).",
+        "en": "Certificate of Contribution Periods and Wages (GOSI)"
+      },
+      "issuer": {
+        "ar": "المؤسسة العامة للتأمينات الاجتماعية (GOSI)",
+        "en": "General Organization for Social Insurance (GOSI)"
+      },
+      "description": {
+        "ar": "شهادة رسمية صادرة من المؤسسة العامة للتأمينات الاجتماعية توثق مدد الاشتراك والخبرات الوظيفية المسجلة بإجمالي 22 شهر اشتراك.",
+        "en": "Official certificate issued by the General Organization for Social Insurance (GOSI) documenting registered employment and contribution periods totaling 22 months."
+      }
+    },
+    {
+      "id": "doc-05",
+      "fileType": "pdf",
+      "category": "professional",
+      "date": "2026-09-24",
+      "title": {
+        "ar": "Hotel Operations",
+        "en": "العمليات الفندقية"
+      },
+      "issuer": {
+        "ar": "أكاديمية السياحة الإلكترونية (UN Tourism) ومدرسة لوزيرن السويسرية للفنادق (SHL)",
+        "en": "Tourism Online Academy (UN Tourism) & SHL"
+      },
+      "description": {
+        "ar": "شهادة إتمام دورة تدريبية مكثفة عبر الإنترنت (MOOC) بعنوان \"العمليات الفندقية\" بواقع 8 ساعات تدريبية، مقدمة من أكاديمية السياحة الإلكترونية التابعة لمنظمة السياحة العالمية (UN Tourism) ومدرسة لوزيرن السويسرية للفنادق (SHL).",
+        "en": "Certificate of completion for the 8-hour Massive Open Online Course (MOOC) in Hotel Operations, offered by the UN Tourism Online Academy in collaboration with SHL (Schweizerische Hotelfachschule Luzern)."
+      }
+    },
+    {
+      "id": "doc-06",
+      "fileType": "pdf",
+      "category": "other",
+      "date": "2026",
+      "title": {
+        "ar": "الدليل التعليمي المستقل: عمليات الفنادق (ترجمة وإضاءات مهنية)",
+        "en": "Hotel Operations: Independent Educational Guide"
+      },
+      "issuer": {
+        "ar": "إعداد شخصي: عبدالرحمن الحيدري (مستند إلى دورة أكاديمية السياحة الإلكترونية وSHL)",
+        "en": "Prepared by Abdulrahman Alhaidari (Based on UN Tourism Online Academy & SHL Course)"
+      },
+      "description": {
+        "ar": "دليل تعليمي مستقل مكوّن من 42 صفحة يقدّم ترجمة وإعادة صياغة عربية شاملة لوحدات دورة «عمليات الفنادق» السبع (المكاتب الأمامية، الإشراف الداخلي، الأغذية والمشروبات، إدارة الإيرادات، المبيعات والتسويق، وخدمة العملاء)، مدعوماً بقسم \"الإضاءات المهنية\" من واقع الخبرة الميدانية في الاستقبال الفندقي، بالإضافة إلى مجموعة بطاقات مراجعة للمصطلحات الفندقية عبر منصة Quizlet.",
+        "en": "A 42-page independent educational guide offering a comprehensive Arabic translation and structured rephrasing of the 7-module \"Hotel Operations\" course (covering Front Office, Housekeeping, F&B, Revenue Management, Sales & Marketing, and Customer Service), enriched with a \"Professional Insights\" section drawn from hands-on front-desk experience and a curated Quizlet hospitality terminology deck."
+      }
+    },
+    {
+      "id": "doc-07",
+      "fileType": "pdf",
+      "category": "professional",
+      "date": "2020-05-07",
+      "title": {
+        "ar": "IT Essentials: أساسيات تقنية المعلومات (مكونات الحاسب المادية والبرمجية)",
+        "en": "IT Essentials: PC Hardware and Software"
+      },
+      "issuer": {
+        "ar": "أكاديمية سيسكو للشبكات",
+        "en": "Cisco Networking Academy"
+      },
+      "description": {
+        "ar": "شهادة إتمام دورة أساسيات تقنية المعلومات: مكونات الحاسب المادية والبرمجية ضمن برنامج أكاديمية سيسكو للشبكات (رقم التحقق: 4dd1279e-d923-458f-9fa5-b7a653314136).",
+        "en": "Certificate of completion for the IT Essentials: PC Hardware and Software course through the Cisco Networking Academy program (Cert ID: 4dd1279e-d923-458f-9fa5-b7a653314136)."
+      }
+    },
+    {
+      "id": "doc-08",
+      "fileType": "pdf",
+      "category": "other",
+      "date": "2026-01-14",
+      "title": {
+        "ar": "الهوية الوطنية",
+        "en": "National ID"
+      },
+      "issuer": {
+        "ar": "وزارة الداخلية (المملكة العربية السعودية)",
+        "en": "Ministry of Interior (Saudi Arabia)"
+      },
+      "description": {
+        "ar": "Official digital copy of the Saudi National ID issued by the Ministry of Interior (shared via Absher / Tawakkalna).",
+        "en": "نسخة إلكترونية رسمية من بطاقة الهوية الوطنية صادرة من وزارة الداخلية في المملكة العربية السعودية (مُصدّرة عبر منصة أبشر / توكلنا)."
+      }
+    },
+    {
+      "id": "doc-09",
+      "fileType": "pdf",
+      "category": "professional",
+      "date": "2021-03-29",
+      "title": {
+        "ar": "NDG Linux Essentials: أساسيات نظام لينكس",
+        "en": "NDG Linux Essentials"
+      },
+      "issuer": {
+        "ar": "أكاديمية سيسكو للشبكات",
+        "en": "Cisco Networking Academy"
+      },
+      "description": {
+        "ar": "شهادة إتمام دورة أساسيات نظام التشغيل لينكس (NDG Linux Essentials) ضمن برنامج أكاديمية سيسكو للشبكات (رقم التحقق: ef03f72c-76e9-4fd1-8a87-7c1e4f13b09a).",
+        "en": "Certificate of completion for the Partner: NDG Linux Essentials course through the Cisco Networking Academy program (Cert ID: ef03f72c-76e9-4fd1-8a87-7c1e4f13b09a)."
+      }
+    },
+    {
+      "id": "doc-10",
+      "fileType": "pdf",
+      "category": "other",
+      "date": "2026-10-11",
+      "title": {
+        "ar": "خطاب آيبان (مصرف الراجحي)",
+        "en": "IBAN Letter (Al Rajhi Bank)"
+      },
+      "issuer": {
+        "ar": "مصرف الراجحي",
+        "en": "Al Rajhi Bank"
+      },
+      "description": {
+        "ar": "خطاب تعريف رسمي برقم الحساب المصرفي الدولي (IBAN) صادر من مصرف الراجحي لغرض استلام الحوالات المالية والرواتب.",
+        "en": "Official International Bank Account Number (IBAN) letter issued by Al Rajhi Bank for receiving local remittances and salaries."
+      }
+    },
+    {
+      "id": "doc-11",
+      "fileType": "image",
+      "category": "other",
+      "date": "2026-05-15",
+      "title": {
+        "ar": "إثبات العنوان الوطني",
+        "en": "National Address Proof"
+      },
+      "issuer": {
+        "ar": "البريد السعودي (سبل) - العنوان الوطني",
+        "en": "Saudi Post (SPL) - National Address"
+      },
+      "description": {
+        "ar": "وثيقة إثبات عنوان وطني رسمية صادرة إلكترونياً من البريد السعودي (سبل) في المملكة العربية السعودية.",
+        "en": "Official electronic National Address proof document issued by Saudi Post (SPL) in Saudi Arabia."
+      }
+    },
+    {
+      "id": "doc-12",
+      "fileType": "pdf",
+      "category": "professional",
+      "date": "2022",
+      "title": {
+        "ar": "دليل تثبيت وإعداد نظام Wazuh وأداة Sysmon",
+        "en": "Wazuh and Sysmon Installation & Configuration Guide"
+      },
+      "issuer": {
+        "ar": "إعداد شخصي: عبدالرحمن الحيدري",
+        "en": "Prepared by Abdulrahman Alhaidari"
+      },
+      "description": {
+        "ar": "دليل تقني مصوّر باللغة العربية مكون من 27 صفحة يشرح خطوات بناء بيئة مراقبة أمنية (SIEM) متكاملة؛ بدءاً من استيراد وتهيئة خادم Wazuh على VirtualBox وتأمين كلمات المرور وربط عميل Windows، وصولاً إلى تثبيت أداة Sysmon بملف تهيئة SwiftOnSecurity وربط سجلاتها بلوحة تحكم Wazuh لتحليل الأحداث الأمنية واكتشاف التهديدات.",
+        "en": "A 27-page illustrated Arabic technical guide detailing the setup of an integrated SIEM monitoring environment—covering importing and configuring the Wazuh server on VirtualBox, hardening credentials, enrolling a Windows agent, deploying Microsoft Sysmon with SwiftOnSecurity's configuration, and forwarding operational logs to the Wazuh dashboard for threat detection and log analysis"
+      }
+    },
+    {
+      "id": "doc-13",
+      "fileType": "pdf",
+      "category": "other",
+      "date": "2018-09-12",
+      "title": {
+        "ar": "شهادة مخالصة وخبرة (شركة بتا السعودية)",
+        "en": "Experience Certificate (Saudi BTA)"
+      },
+      "issuer": {
+        "ar": "شركة بتا السعودية لخدمات الأطعمة والأشربة في المطارات المحدودة",
+        "en": "Saudi BTA Airports Food & Beverage Services Co Ltd"
+      },
+      "description": {
+        "ar": "شهادة مخالصة وخبرة صادرة من شركة بتا السعودية لخدمات الأطعمة والأشربة في المطارات المحدودة، توثق العمل بوظيفة (محاسب) خلال الفترة من 09/08/2018 إلى 01/09/2018.",
+        "en": "Experience and clearance certificate issued by Saudi BTA Airports Food & Beverage Services Co Ltd, certifying employment at Madinah Airport as a Server from 09/08/2018 to 01/09/2018."
+      }
+    },
+    {
+      "id": "doc-14",
+      "fileType": "pdf",
+      "category": "professional",
+      "date": "2025-09-26",
+      "title": {
+        "ar": "برنامج التعليم المستمر للغة الإنجليزية كلغة أجنبية – المستوى فوق المتوسط (B2)",
+        "en": "English as a Foreign Language Continuing Education Programme – Upper Intermediate: B2"
+      },
+      "issuer": {
+        "ar": "مركز اللغة الإنجليزية بجامعة كيب تاون (University of Cape Town)",
+        "en": "University of Cape Town – English Language Centre (ELC)"
+      },
+      "description": {
+        "ar": "شهادة إتمام برنامج التعليم المستمر للغة الإنجليزية كلغة أجنبية لمدة 15 أسبوعاً (من 9 يونيو إلى 26 سبتمبر 2025) بمستوى فوق المتوسط (B2)، صادر من مركز اللغة الإنجليزية بجامعة كيب تاون.",
+        "en": "Certificate of completion for the 15-week English as a Foreign Language Continuing Education Programme at the Upper Intermediate (B2) level (9 June 2025 – 26 September 2025), issued by the University of Cape Town English Language Centre (ELC)."
+      }
+    },
+    {
+      "id": "doc-15",
+      "fileType": "pdf",
+      "category": "experience",
+      "date": "2023-03-01",
+      "title": {
+        "ar": "خطاب توصية أكاديمية (الكلية التقنية بالمدينة المنورة)",
+        "en": "Academic Recommendation Letter (Madinah College of Technology)"
+      },
+      "issuer": {
+        "ar": "المؤسسة العامة للتدريب التقني والمهني – الكلية التقنية بالمدينة المنورة",
+        "en": "Technical and Vocational Training Corporation (TVTC) – Madinah College of Technology"
+      },
+      "description": {
+        "ar": "خطاب توصية أكاديمية صادر من المهندس محمد الحجيلي (محاضر في الكلية التقنية بالمدينة المنورة)، يشيد بالأداء الدراسي والتقني المتميز والجدية والشغف بالتعلم، ويوصي بالالتحاق ببرامج الدراسات العليا.",
+        "en": "Academic recommendation letter from Eng. Mohammed Alhojaily (Lecturer at Madinah College of Technology), commending strong technical capability, dedication, and eagerness to learn, and recommending admission to graduate studies."
+      }
+    },
+    {
+      "id": "doc-16",
+      "fileType": "pdf",
+      "category": "professional",
+      "date": "2022-11-24",
+      "title": {
+        "ar": "الشهادة الجامعية المتوسطة في تخصص شبكات الحاسب (وثيقة تخرج)",
+        "en": "Associate Degree in Network Technology (Graduation Certificate)"
+      },
+      "issuer": {
+        "ar": "المؤسسة العامة للتدريب التقني والمهني – الكلية التقنية بالمدينة المنورة",
+        "en": "Technical and Vocational Training Corporation (TVTC) – College of Technology at Medina"
+      },
+      "description": {
+        "ar": "وثيقة تخرج الشهادة الجامعية المتوسطة من قسم الحاسب وتقنية المعلومات (تخصص شبكات الحاسب) في الكلية التقنية بالمدينة المنورة، بمعدل تراكمي 4.08 من 5 وتقدير (جيد جداً) للفصل التدريبي الأول 1443/1444هـ.",
+        "en": "Graduation certificate for the Associate Degree of College of Technology in Network Technology (Department of Computer and Information Technology) from the College of Technology at Medina, with a cumulative GPA of 4.08 out of 5.00 and a \"Very Good\" grade (First Semester 2022/2023)."
+      }
+    },
+    {
+      "id": "doc-17",
+      "fileType": "pdf",
+      "category": "professional",
+      "date": "2023-10-03",
+      "title": {
+        "ar": "برنامج اللغة الإنجليزية المكثف لخريجي الكليات التقنية – المستوى (A2)",
+        "en": "Intensive English Language Program for Graduates of Technical Colleges – CEFR Level A2"
+      },
+      "issuer": {
+        "ar": "المؤسسة العامة للتدريب التقني والمهني (TVTC)",
+        "en": "Technical and Vocational Training Corporation (TVTC)"
+      },
+      "description": {
+        "ar": "شهادة إتمام برنامج اللغة الإنجليزية المكثف لخريجي الكليات التقنية (المستوى A2 وفق الإطار الأوروبي المرجعي المشترك للغات CEFR) بواقع 600 ساعة تدريبية خلال الفترة من 30 أبريل إلى 7 سبتمبر 2023، وبدرجة إجمالية 93%.",
+        "en": "Certificate of completion for the TVTC Intensive English Language Program for Graduates of Technical Colleges (CEFR Level A2), consisting of 600 hours of language training from 30 April 2023 to 07 September 2023, with an overall score of 93%."
+      }
+    },
+    {
+      "id": "doc-18",
+      "fileType": "pdf",
+      "category": "other",
+      "date": "2022",
+      "title": {
+        "ar": "ملخص ودليل الذكاء العاطفي",
+        "en": "Emotional Intelligence Summary & Guide"
+      },
+      "issuer": {
+        "ar": "إعداد شخصي: عبدالرحمن سهل الحيدري (مستند إلى محتوى مؤسسة محمد بن سلمان «مسك»)",
+        "en": "Prepared by Abdulrahman Sahal Alhaidari (Based on the Emotional Intelligence Course)"
+      },
+      "description": {
+        "ar": "ملف تعليمي مكوّن من 21 صفحة يتناول مفاهيم الذكاء العاطفي وأهميته وتأثيره في بيئة العمل، ويستعرض نماذجه العلمية (نموذج ماير وسالوفي التكاملي ونموذج بار أون المختلط) ومستوياته الأربعة، إلى جانب خطوات تنمية مهاراته وتوظيفه عملياً في تحسين العلاقة بالذات والآخرين، وحل المشكلات، والتفاوض، والعمل ضمن فريق، وتحديات منظمات المستقبل.",
+        "en": "A 21-page educational guide covering the concepts and workplace impact of Emotional Intelligence, exploring key models (Mayer & Salovey's Ability Model and Bar-On's Mixed Model) and its four levels, alongside practical strategies for developing EI skills and applying them to self-awareness, interpersonal relationships, problem-solving, negotiation, teamwork, and future organizations."
+      }
+    }
+  ]
+}
