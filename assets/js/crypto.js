@@ -1,11 +1,4 @@
-/**
- * CV Vault Cryptography & Pure-JS ZIP Utilities
- * - Envelope Encryption using Web Crypto API (AES-256-GCM + PBKDF2-HMAC-SHA256)
- * - Format CVLT1 (Password-protected manifest):
- *     [5B magic "CVLT1"][1B flags=1][4B iterations BE][16B salt][12B iv][ciphertext + 16B GCM tag]
- * - Format CVLT2 (Master-key-protected file):
- *     [5B magic "CVLT2"][1B flags=2][12B iv][ciphertext + 16B GCM tag]
- */
+
 
 const MAGIC_V1 = new Uint8Array([0x43, 0x56, 0x4c, 0x54, 0x31]); // "CVLT1"
 const MAGIC_V2 = new Uint8Array([0x43, 0x56, 0x4c, 0x54, 0x32]); // "CVLT2"
