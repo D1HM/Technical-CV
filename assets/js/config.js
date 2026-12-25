@@ -263,7 +263,7 @@ export const SITE_CONFIG = {
       },
       tags: ["Security Onion", "Suricata", "Zeek", "Wireshark", "Kibana", "VirtualBox", "Linux", "VMware"],
       externalUrl: "https://canva.link/omq4xrxikkwa0p8",
-      externalLabel: { ar: "الرابط المباشر (يُحدَّث باستمرار)", en: "Live Link (Continuously Updated)" },
+      externalLabel: { ar: "الرابط المباشر (يُحدَّث باستمرار الصفحة 31)", en: "Live Link (Continuously Updated Page 31)" },
       attachments: []
     },
     {
