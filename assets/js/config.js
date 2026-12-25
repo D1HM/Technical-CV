@@ -1,11 +1,4 @@
-/**
- * ============================================================================
- * PORTFOLIO CONFIGURATION FILE (ملف إعدادات الموقع)
- * ----------------------------------------------------------------------------
- * عدّل هذا الملف فقط لتحديث بياناتك، روابط التواصل، المهارات، المشاريع،
- * الخبرات، وبطاقات الشهادات المقفلة.
- * ============================================================================
- */
+
 
 export const SITE_CONFIG = {
   // Default language when visiting without ?lang= ("en" or "ar")
@@ -269,7 +262,7 @@ export const SITE_CONFIG = {
         ]
       },
       tags: ["Security Onion", "Suricata", "Zeek", "Wireshark", "Kibana", "VirtualBox", "Linux", "VMware"],
-      externalUrl: "https://canva.link/0fffu0yhygbkgk3",
+      externalUrl: "https://canva.link/omq4xrxikkwa0p8",
       externalLabel: { ar: "الرابط المباشر (يُحدَّث باستمرار)", en: "Live Link (Continuously Updated)" },
       attachments: []
     },
